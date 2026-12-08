@@ -87,6 +87,15 @@ export const trainingLog: TrainingRecord[] = [
     url: "https://impodo.tistory.com/4"
   },
   {
+    id: "224211646512",
+    title: "쿠션언어란 무엇일까, 직장 내 소통을 바꾸는 세 단계 (H기관 교육 후기)",
+    date: "2026-03-12",
+    summary: "직장 내 갈등은 무슨 말을 했느냐보다 어떻게 말했느냐에서 시작되는 경우가 많습니다. 같은 내용이라도 전달 방식에 따라 상대의 반응이 완전히 달라지기 때문입니다.",
+    thumbnail: "",
+    tags: ["커뮤니케이션교육", "쿠션언어", "조직소통", "갈등관리"],
+    url: "https://impodo.tistory.com/57"
+  },
+  {
     id: "224211641761",
     title: "신입사원 보고서 교육, 왜 마인드맵부터 그리게 할까 (C사 과정 후기)",
     date: "2026-03-10",
@@ -112,15 +121,6 @@ export const trainingLog: TrainingRecord[] = [
     thumbnail: "",
     tags: ["기자단교육", "제목짓기", "클릭률", "콘텐츠기획"],
     url: "https://impodo.tistory.com/49"
-  },
-  {
-    id: "224166597878",
-    title: "기자단 기사작성 교육, 형식부터 가르치면 왜 실패할까",
-    date: "2026-02-16",
-    summary: "육하원칙을 맞추고 역피라미드 구조로 쓰라고 가르쳤더니 보도자료를 옮겨 놓은 듯한 글이 돌아오는 경우가 있습니다. 형식은 갖췄는데 읽히지 않는 글입니다.",
-    thumbnail: "",
-    tags: ["기자단교육", "기사작성법", "리드작성", "콘텐츠글쓰기"],
-    url: "https://impodo.tistory.com/47"
   },
   {
     id: "224168347380",
