@@ -15,6 +15,15 @@ export type TrainingRecord = {
 
 export const trainingLog: TrainingRecord[] = [
   {
+    id: "224499746496",
+    title: "사업계획서 AI 작성법, 왜 뼈대는 사람이 먼저 세워야 할까 (C기관 임직원 2일 과정 후기)",
+    date: "2026-12-01",
+    summary: "사업계획서를 AI로 쓰면 결과가 들쭉날쭉한 이유는 AI의 성능이 아니라 순서에 있습니다. 논리의 뼈대 없이 \"계획서 써줘\"라고 요청하면, AI는 그럴듯하지만 우리 사업과 맞지 않는 문장을 만들어 냅니다.",
+    thumbnail: "",
+    tags: ["사업계획서작성법", "AI문서작성", "기획서작성법", "공문서작성법"],
+    url: "https://impodo.tistory.com/58"
+  },
+  {
     id: "224462063774",
     title: "신입사원 업무관리 교육, 왜 성공 기준부터 적게 할까 (K기관 입문교육 후기)",
     date: "2026-11-02",
@@ -103,15 +112,6 @@ export const trainingLog: TrainingRecord[] = [
     thumbnail: "",
     tags: ["신입사원교육", "보고서작성법", "업무관리", "구조화"],
     url: "https://impodo.tistory.com/51"
-  },
-  {
-    id: "224166604450",
-    title: "두괄식 기사 작성, 첫 문장에 무엇을 놓아야 할까",
-    date: "2026-03-04",
-    summary: "결론부터 쓰라고 가르쳤더니 첫 문장에 좋았다는 평가가 들어옵니다. 형식은 두괄식이 맞지만 읽을 이유가 사라진 글이 됩니다.",
-    thumbnail: "",
-    tags: ["기자단교육", "두괄식", "기사작성법", "리드문"],
-    url: "https://impodo.tistory.com/48"
   },
   {
     id: "224166609128",
