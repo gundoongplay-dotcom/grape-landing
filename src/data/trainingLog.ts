@@ -114,15 +114,6 @@ export const trainingLog: TrainingRecord[] = [
     url: "https://impodo.tistory.com/51"
   },
   {
-    id: "224166609128",
-    title: "기사 제목 짓는 법, 클릭되는 제목은 무엇이 다를까",
-    date: "2026-02-18",
-    summary: "같은 본문인데 제목 한 줄을 바꿨더니 클릭률이 크게 달라지는 경우가 있습니다. 본문은 그대로였습니다.",
-    thumbnail: "",
-    tags: ["기자단교육", "제목짓기", "클릭률", "콘텐츠기획"],
-    url: "https://impodo.tistory.com/49"
-  },
-  {
     id: "224168347380",
     title: "칼럼 글쓰기 교육, 1시간이면 무엇을 바꿀 수 있을까 (HR 담당자 대상)",
     date: "2026-02-02",
@@ -139,5 +130,14 @@ export const trainingLog: TrainingRecord[] = [
     thumbnail: "",
     tags: ["신입사원교육", "보고서작성법", "기획보고서", "원페이지보고서"],
     url: "https://impodo.tistory.com/7"
+  },
+  {
+    id: "223456785218",
+    title: "신입사원 보고서 작성법 교육, 무엇을 가르쳐야 할까? (J금융그룹 4단계 기술 과정 후기)",
+    date: "2024-05-29",
+    summary: "신입사원이 쓴 보고서가 다시 돌아오는 이유는 문장력이 아니라 순서를 모르기 때문입니다. 무엇을 먼저 세우고, 무엇을 제목에 올리고, 무엇을 버려야 하는지 배운 적이 없으니 쓸 수 있는 말을 모두 담게 됩니다.",
+    thumbnail: "",
+    tags: ["보고서작성법", "기획서작성법", "신입사원교육", "보고서교육"],
+    url: "https://impodo.tistory.com/59"
   }
 ];
